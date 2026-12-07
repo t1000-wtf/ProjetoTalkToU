@@ -1,8 +1,4 @@
- <p align="center">
-  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
-    <img src="assets/audio/NOME-DA-IMAGEM.png" alt="TalkToU - Capa do projeto" width="100%">
-  </a>
-</p>
+[![TalkToU — Tecnologia, Comunicação e Inclusão](assets/images/talktou-banner.png)](https://github.com/t1000-wtf/ProjetoTalkToU)
 
 <h1 align="center">🧩 TalkToU — Tecnologia, Comunicação e Inclusão</h1>
 
@@ -13,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong>Uma aplicação desenvolvida para promover comunicação, autonomia, organização e bem-estar de pessoas neurodivergentes.</strong>
+  <strong>Conectando pessoas por meio da tecnologia, da comunicação e da inclusão.</strong>
 </p>
 
 ---
@@ -24,96 +20,85 @@ O **TalkToU** é um aplicativo mobile desenvolvido em equipe com o objetivo de u
 
 A proposta é reunir funcionalidades em um único ambiente, considerando necessidades específicas de pessoas não verbais, pessoas com Transtorno do Espectro Autista (TEA) e pessoas com Transtorno do Déficit de Atenção e Hiperatividade (TDAH).
 
-Mais do que desenvolver uma aplicação, o projeto busca demonstrar como a tecnologia pode contribuir para a autonomia, a comunicação e a qualidade de vida das pessoas.
+O projeto busca facilitar a comunicação, incentivar a autonomia e oferecer ferramentas de apoio à organização pessoal e ao bem-estar.
 
 ## 🎯 Objetivos
 
-- Promover a inclusão digital e a acessibilidade.
-- Facilitar a comunicação de pessoas não verbais.
-- Oferecer recursos de relaxamento e conforto sensorial.
-- Auxiliar na organização de tarefas e atividades diárias.
+- Promover a comunicação e a expressão de necessidades.
+- Oferecer recursos de apoio para momentos de estresse.
+- Auxiliar na organização de tarefas diárias.
 - Incentivar a autonomia dos usuários.
-- Desenvolver uma solução tecnológica com impacto social.
+- Utilizar a tecnologia para ampliar a acessibilidade e a inclusão.
 
-## 🚀 Funcionalidades
+## ✨ Funcionalidades
 
-### 🗣️ 1. Comunicação para pessoas não verbais
+### 🗣️ Comunicação assistida
 
-Uma área dedicada à comunicação alternativa, permitindo que o usuário interaja por meio de botões com áudios de palavras e frases utilizadas no cotidiano.
+Um recurso voltado para pessoas não verbais ou com dificuldades de comunicação oral.
 
-**Recursos:**
+- Botões com palavras e frases utilizadas no cotidiano.
+- Reprodução de áudios associados às opções selecionadas.
+- Gravações de voz realizadas pela equipe do projeto.
+- Apoio à expressão de necessidades e sentimentos.
 
-- Botões de comunicação com palavras e frases.
-- Reprodução de áudios para facilitar a expressão de necessidades.
-- Gravações de voz realizadas por um integrante da equipe.
-- Interface pensada para facilitar o acesso às opções de comunicação.
+### 🎧 Sons relaxantes
 
-### 🧩 2. Recursos de relaxamento para pessoas com TEA
-
-Uma funcionalidade voltada ao bem-estar, disponibilizando sons relaxantes que podem auxiliar o usuário em momentos de estresse, sobrecarga sensorial ou necessidade de tranquilidade.
-
-**Recursos:**
+Uma área dedicada a disponibilizar sons relaxantes para auxiliar usuários em momentos de estresse ou desconforto.
 
 - Reprodução de sons relaxantes.
-- Ambiente voltado ao conforto e ao bem-estar.
-- Possibilidade de utilizar os sons em momentos de estresse.
+- Acesso a conteúdos sonoros em um ambiente simples.
+- Proposta de apoio ao conforto e ao bem-estar.
 
-### ⏱️ 3. Organização e foco para pessoas com TDAH
+### 📅 Organização e foco
 
-Um conjunto de ferramentas desenvolvido para auxiliar no planejamento e acompanhamento das atividades diárias.
+Funcionalidades pensadas para auxiliar pessoas com TDAH na organização da rotina.
 
-**Recursos:**
-
-- Gerenciamento de tarefas.
-- Organização das atividades do dia.
-- Timer para auxiliar na concentração.
-- Acompanhamento do tempo dedicado às atividades.
+- Organização de tarefas diárias.
+- Apoio ao acompanhamento das atividades.
+- Temporizador para auxiliar na concentração.
+- Incentivo à criação de uma rotina mais organizada.
 
 ## 🛠️ Tecnologias utilizadas
 
-| Tecnologia   | Aplicação                              |
-| ------------ | -------------------------------------- |
-| Flutter      | Desenvolvimento do aplicativo mobile   |
-| Dart         | Linguagem de programação do aplicativo |
-| Node.js      | Desenvolvimento do backend             |
-| JavaScript   | Lógica e implementação do backend      |
-| Git e GitHub | Versionamento e colaboração no projeto |
+| Tecnologia | Aplicação |
+|---|---|
+| Flutter | Desenvolvimento do aplicativo mobile |
+| Dart | Linguagem utilizada no desenvolvimento mobile |
+| Node.js | Ambiente de execução do backend |
+| JavaScript | Desenvolvimento da lógica do backend |
 
-## 🏗️ Arquitetura do projeto
+## 🏗️ Estrutura do projeto
 
-O TalkToU utiliza uma estrutura dividida entre aplicação mobile e backend, permitindo organizar a interface do usuário e a lógica responsável pelo processamento das funcionalidades.
+A aplicação utiliza uma estrutura dividida entre o aplicativo mobile e o backend, permitindo separar a interface utilizada pelo usuário da lógica responsável pelo processamento das funcionalidades.
 
 ```text
 TalkToU/
 │
 ├── mobile/
-│   ├── lib/
-│   ├── assets/
-│   ├── android/
-│   ├── ios/
-│   └── pubspec.yaml
+│   └── Aplicativo Flutter
 │
 ├── backend/
-│   ├── src/
-│   ├── package.json
-│   └── ...
+│   └── API Node.js
+│
+├── assets/
+│   ├── images/
+│   └── audio/
 │
 └── README.md
 ```
 
-*Observação: a estrutura acima é ilustrativa. Consulte as pastas reais do repositório para identificar a organização definitiva do código.*
+*Observação: estrutura ilustrativa. Os nomes das pastas podem variar conforme a organização atual do repositório.*
 
-## ⚙️ Como executar o projeto
+## 🚀 Como executar o projeto
 
 ### Pré-requisitos
 
-Antes de iniciar, tenha instalado:
+Antes de começar, é necessário ter instalado:
 
-- [Flutter SDK](https://docs.flutter.dev/get-started/install)
-- [Dart SDK](https://dart.dev/get-dart)
+- [Flutter](https://docs.flutter.dev/get-started/install)
+- [Dart](https://dart.dev/get-dart)
 - [Node.js](https://nodejs.org/)
 - [Git](https://git-scm.com/)
-- Android Studio ou Visual Studio Code.
 
 ### 1. Clonar o repositório
 
@@ -121,82 +106,86 @@ Antes de iniciar, tenha instalado:
 git clone https://github.com/t1000-wtf/ProjetoTalkToU.git
 ```
 
-### 2. Acessar o projeto
+Entre na pasta do projeto:
 
 ```bash
 cd ProjetoTalkToU
 ```
 
-### 3. Instalar as dependências do Flutter
+### 2. Executar o aplicativo mobile
 
-Entre na pasta do aplicativo Flutter e execute:
+Acesse a pasta do aplicativo Flutter:
+
+```bash
+cd mobile
+```
+
+Instale as dependências:
 
 ```bash
 flutter pub get
 ```
 
-### 4. Executar o aplicativo
-
-Com um emulador ou dispositivo conectado:
+Execute o aplicativo:
 
 ```bash
 flutter run
 ```
 
-### 5. Executar o backend
+### 3. Executar o backend
 
-Caso o backend esteja em uma pasta separada:
+Em outro terminal, acesse a pasta do backend:
 
 ```bash
 cd backend
+```
+
+Instale as dependências:
+
+```bash
 npm install
 ```
 
-Em seguida, execute o comando de inicialização definido no `package.json`, por exemplo:
+Execute o backend utilizando o script configurado no `package.json`. Por exemplo:
 
 ```bash
-npm start
+npm run dev
 ```
 
-*Observação: os comandos podem variar conforme a configuração e a estrutura atual do projeto.*
+*Os caminhos e comandos de execução devem corresponder à estrutura e aos scripts existentes no repositório.*
 
 ## 🌍 Impacto social
 
-O TalkToU nasceu da ideia de que a tecnologia deve ser acessível a todos.
+O TalkToU foi idealizado com a proposta de mostrar como a tecnologia pode contribuir para uma sociedade mais acessível e inclusiva.
 
-Pessoas neurodivergentes podem enfrentar desafios relacionados à comunicação, organização e processamento de estímulos sensoriais. Pensando nisso, nossa equipe desenvolveu recursos que buscam tornar algumas dessas atividades mais acessíveis.
+Ao reunir ferramentas de comunicação assistida, sons relaxantes e organização pessoal, o projeto busca atender diferentes necessidades e proporcionar mais autonomia aos usuários.
 
-O projeto representa uma oportunidade de aplicar conhecimentos de desenvolvimento mobile e backend na construção de uma solução com propósito social.
-
-**Nosso objetivo é aproximar pessoas por meio da tecnologia, promovendo mais autonomia, acessibilidade e inclusão.**
-
-## 👨‍💻 Desenvolvimento
-
-O TalkToU foi desenvolvido como um projeto colaborativo, envolvendo planejamento, desenvolvimento de funcionalidades e integração de tecnologias.
-
-Durante sua construção, foram trabalhados conhecimentos como:
-
-- Desenvolvimento de aplicações mobile com Flutter.
-- Programação utilizando Dart.
-- Desenvolvimento backend com Node.js.
-- Organização e estruturação de projetos.
-- Versionamento de código com Git e GitHub.
-- Desenvolvimento de soluções com foco em acessibilidade e experiência do usuário.
+Mais do que desenvolver um aplicativo, a iniciativa representa o compromisso de utilizar a programação para criar soluções com propósito social.
 
 ## 🔮 Melhorias futuras
 
-O projeto possui possibilidades de expansão, como:
+- Aprimorar a personalização dos recursos de comunicação.
+- Ampliar a biblioteca de áudios e sons relaxantes.
+- Evoluir as ferramentas de organização e foco.
+- Melhorar a experiência de acessibilidade e usabilidade.
+- Adicionar novas funcionalidades conforme as necessidades dos usuários.
 
-- Ampliação das categorias de comunicação alternativa.
-- Personalização dos botões e frases.
-- Inclusão de novos recursos de acessibilidade.
-- Melhorias na experiência e usabilidade.
-- Expansão das ferramentas de organização pessoal.
-- Implementação de novas funcionalidades de acordo com as necessidades dos usuários.
+## 👨‍💻 Desenvolvimento
 
-## 📌 Repositório
+O projeto foi desenvolvido em equipe, envolvendo planejamento, desenvolvimento de funcionalidades e integração de tecnologias mobile e backend.
 
-\<p align="center">   \<a href="[https://github.com/t1000-wtf/ProjetoTalkToU](https://github.com/t1000-wtf/ProjetoTalkToU)">     \<img src="[https://img.shields.io/badge/GitHub-Acessar%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Acessar%20reposit%C3%B3rio-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+A iniciativa proporcionou experiência prática com desenvolvimento de software, trabalho colaborativo e criação de soluções tecnológicas voltadas à inclusão.
 
-🔗 **Link:** [https://github.com/t1000-wtf/ProjetoTalkToU](https://github.com/t1000-wtf/ProjetoTalkToU)
+## 🔗 Repositório
 
+<p align="center">
+  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
+    <img src="https://img.shields.io/badge/GitHub-Acessar%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>TalkToU — Porque toda pessoa merece ser ouvida, compreendida e incluída. 💙</strong>
+</p>
