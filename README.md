@@ -198,7 +198,7 @@ A iniciativa proporcionou experiência prática com desenvolvimento de software,
 <p align="center">
   <img src="assets/audio/talktou.jpg"
        alt="Tela do aplicativo TalkToU"
-       width="70%">
+       width="50%">
 </p>
 
 ---
