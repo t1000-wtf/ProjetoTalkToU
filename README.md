@@ -1,4 +1,4 @@
-[![TalkToU — Tecnologia, Comunicação e Inclusão](assets/images/talktou-banner.png)](https://github.com/t1000-wtf/ProjetoTalkToU)
+[![TalkToU — Tecnologia, Comunicação e Inclusão](assets/audio/talktou.jpg)](https://github.com/t1000-wtf/ProjetoTalkToU)
 
 <h1 align="center">🧩 TalkToU — Tecnologia, Comunicação e Inclusão</h1>
 
