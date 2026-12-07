@@ -1,10 +1,10 @@
-<!-- <p align="center">
+ <p align="center">
   <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
-    <img src="assets/audio/talktou.jpg"
+    <img src="assets/audio/ImagemParaGit.png"
          alt="TalkToU — Tecnologia, Comunicação e Inclusão"
          width="70%">
   </a>
-</p> -->
+</p> 
 
 <h1 align="center">🧩 TalkToU — Tecnologia, Comunicação e Inclusão</h1>
 
@@ -189,6 +189,18 @@ A iniciativa proporcionou experiência prática com desenvolvimento de software,
     <img src="https://img.shields.io/badge/GitHub-Acessar%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
+
+
+<p align="center">
+  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
+    <img src="assets/audio/aappTalktoU.jpg"
+         alt="TalkToU — Tecnologia, Comunicação e Inclusão"
+         width="70%">
+  </a>
+</p> 
+
+
+
 
 ---
 
