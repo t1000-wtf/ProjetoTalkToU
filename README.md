@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
+    <img src="assets/audio/nome-da-imagem.png"
+         alt="TalkToU - Tecnologia, Comunicação e Inclusão"
+         width="100%">
+  </a>
+</p>
+
 # 🧩 TalkToU — Tecnologia, Comunicação e Inclusão
 
 \<p align="center">
