@@ -194,12 +194,3 @@ O projeto possui possibilidades de expansão, como:
 
 🔗 **Link:** [https://github.com/t1000-wtf/ProjetoTalkToU](https://github.com/t1000-wtf/ProjetoTalkToU)
 
----
-
-\<p align="center">
-&#x20; Desenvolvido com 💙 por uma equipe que acredita no poder da tecnologia para transformar vidas.
-\</p>
-
-\<p align="center">
-&#x20; \<strong>TalkToU — A tecnologia conectando pessoas.\</strong>
-\</p>
