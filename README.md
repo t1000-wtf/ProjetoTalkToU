@@ -1,4 +1,10 @@
-🧩 TalkToU — Tecnologia, Comunicação e Inclusão
+ <p align="center">
+  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
+    <img src="assets/audio/NOME-DA-IMAGEM.png" alt="TalkToU - Capa do projeto" width="100%">
+  </a>
+</p>
+
+<h1 align="center">🧩 TalkToU — Tecnologia, Comunicação e Inclusão</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
@@ -9,16 +15,6 @@
 <p align="center">
   <strong>Uma aplicação desenvolvida para promover comunicação, autonomia, organização e bem-estar de pessoas neurodivergentes.</strong>
 </p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge](https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge)" />
-\</p>
-
-\<p align="center">
-&#x20; \<strong>Uma aplicação desenvolvida para promover comunicação, autonomia, organização e bem-estar de pessoas neurodivergentes.\</strong>
-\</p>
 
 ---
 
