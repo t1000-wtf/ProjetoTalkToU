@@ -1,12 +1,14 @@
+🧩 TalkToU — Tecnologia, Comunicação e Inclusão
+
 <p align="center">
-  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
-    <img src="assets/audio/nome-da-imagem.png"
-         alt="TalkToU - Tecnologia, Comunicação e Inclusão"
-         width="100%">
-  </a>
+  <img src="https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge" />
 </p>
 
-# 🧩 TalkToU — Tecnologia, Comunicação e Inclusão
+<p align="center">
+  <strong>Uma aplicação desenvolvida para promover comunicação, autonomia, organização e bem-estar de pessoas neurodivergentes.</strong>
+</p>
 
 \<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)" />
