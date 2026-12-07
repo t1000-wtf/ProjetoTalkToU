@@ -1,4 +1,10 @@
-[![TalkToU — Tecnologia, Comunicação e Inclusão](assets/audio/talktou.jpg)](https://github.com/t1000-wtf/ProjetoTalkToU)
+<p align="center">
+  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
+    <img src="assets/audio/talktou.jpg"
+         alt="TalkToU — Tecnologia, Comunicação e Inclusão"
+         width="70%">
+  </a>
+</p>
 
 <h1 align="center">🧩 TalkToU — Tecnologia, Comunicação e Inclusão</h1>
 
