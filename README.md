@@ -1,14 +1,17 @@
- <p align="center">
+# 🧩 TalkToU — Tecnologia, Comunicação e Inclusão
+
+<p align="center">
   <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
     <img src="assets/audio/ImagemParaGit.png"
          alt="TalkToU — Tecnologia, Comunicação e Inclusão"
-         width="70%">
+         width="75%">
   </a>
-</p> 
-
-<h1 align="center">🧩 TalkToU — Tecnologia, Comunicação e Inclusão</h1>
+</p>
 
 <p align="center">
+  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
+    <img src="https://img.shields.io/badge/GitHub-Acessar%20projeto-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
   <img src="https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge" />
@@ -190,17 +193,13 @@ A iniciativa proporcionou experiência prática com desenvolvimento de software,
   </a>
 </p>
 
+## 📱 Imagem da aplicação
 
 <p align="center">
-  <a href="https://github.com/t1000-wtf/ProjetoTalkToU">
-    <img src="assets/audio/aappTalktoU.jpg"
-         alt="TalkToU — Tecnologia, Comunicação e Inclusão"
-         width="70%">
-  </a>
-</p> 
-
-
-
+  <img src="assets/audio/talktou.jpg"
+       alt="Tela do aplicativo TalkToU"
+       width="70%">
+</p>
 
 ---
 
